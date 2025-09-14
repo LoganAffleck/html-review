@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Multimedia gallery showcasing Sarah Johnson's video content, audio projects, and interactive media for web development portfolio">
+    <meta name="author" content="Sarah Johnson">
+    <title>Multimedia Showcase - Sarah Johnson | Video, Audio & Interactive Media</title>
+</head>
+<body>
+    <header>
+        <h1>Multimedia Showcase</h1>
+        <p>Video, Audio, and Interactive Content Portfolio</p>
+    </header>
+
+    <nav role="navigation">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="achievements.html">Achievements</a></li>
+            <li><a href="multimedia-showcase.html" aria-current="page">Multimedia</a></li>
+            <li><a href="data-tables.html">Programming Languages</a></li>
+            <li><a href="contact-form.html">Contact</a></li>
+            <li><a href="site-map.html">Site Map</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <article>
+            <section>
+                <h2>Video Content</h2>
+                
+                <h3>Personal Introduction Video</h3>
+                <video controls poster="assets/images/video-poster.jpg" width="640" height="360">
+                    <source src="assets/videos/introduction-video.mp4" type="video/mp4">
+                    <source src="assets/videos/introduction-video.webm" type="video/webm">
+                    <track kind="captions" src="assets/videos/introduction-captions.vtt" srclang="en" label="English" default>
+                    <p>Your browser doesn't support HTML video. Here is a <a href="assets/videos/introduction-video.mp4">link to the video</a> instead.</p>
+                </video>
+                <p>A brief introduction to who I am, my passion for web development, and my goals for the future. This video was recorded in my home office and showcases my communication skills and personality.</p>
+                
+                <h3>Coding Tutorial Demonstration</h3>
+                <video controls poster="assets/images/tutorial-poster.jpg" width="640" height="360">
+                    <source src="assets/videos/coding-tutorial.mp4" type="video/mp4">
+                    <track kind="captions" src="assets/videos/tutorial-captions.vtt" srclang="en" label="English" default>
+                    <p>Your browser doesn't support HTML video. Here is a <a href="assets/videos/coding-tutorial.mp4">link to the video</a> instead.</p>
+                </video>
+                <p>A sample from my coding tutorial series where I explain how to create accessible navigation menus using semantic HTML and ARIA attributes.</p>
+            </section>
+
+            <section>
+                <h2>Audio Content</h2>
+                
+                <h3>Podcast Episode Sample</h3>
+                <audio controls>
+                    <source src="assets/audio/podcast-sample.mp3" type="audio/mpeg">
+                    <source src="assets/audio/podcast-sample.ogg" type="audio/ogg">
+                    <p>Your browser doesn't support HTML audio. Here is a <a href="assets/audio/podcast-sample.mp3">link to the audio</a> instead.</p>
+                </audio>
+                <p>A 3-minute excerpt from Episode 12 of "Code Coffee & Conversations" where I discuss the importance of semantic HTML in web accessibility.</p>
+                
+                <details>
+                    <summary>Episode Transcript</summary>
+                    <p><strong>Sarah:</strong> Welcome back to Code Coffee & Conversations. I'm your host, Sarah Johnson, and today we're diving deep into semantic HTML. You know, when I first started learning web development, I thought HTML was just about making text appear on a webpage. But semantic HTML is so much more than that.</p>
+                    <p><strong>Sarah:</strong> Think of semantic HTML as giving meaning to your content. When you use elements like header, nav, main, and footer, you're not just organizing your page visually - you're creating a roadmap that assistive technologies can follow. Screen readers rely on these semantic markers to help users navigate efficiently.</p>
+                    <p><strong>Sarah:</strong> For example, instead of using a generic div for your navigation menu, use the nav element. It tells browsers and assistive devices exactly what that section is for. It's these small choices that make the web more inclusive for everyone.</p>
+                </details>
+            </section>
+
+            <section>
+                <h2>External Media Embeds</h2>
+                
+                <h3>Educational Video</h3>
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/UB1O30fR-EE" 
+                        title="HTML semantic elements tutorial video" 
+                        frameborder="0" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                        allowfullscreen>
+                </iframe>
+                <p>A comprehensive tutorial I created about HTML semantic elements, published on YouTube as part of my educational content series.</p>
+                
+                <h3>Location Map</h3>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2795.3045810478216!2d-122.68482908444225!3d45.50815997910149!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x54950a1a3a4e1d3b%3A0x9f3d7b7c8e2e4d5f!2sPortland%20State%20University!5e0!3m2!1sen!2sus!4v1234567890123"
+                        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" 
+                        title="Map showing Portland State University location where Sarah studies computer science">
+                </iframe>
+                <p>Portland State University, where I'm pursuing my Computer Science degree and actively involved in the tech community.</p>
+                
+                <h3>Project Documentation</h3>
+                <iframe src="https://docs.google.com/presentation/d/e/2PACX-1vQexample/embed?start=false&loop=false&delayms=3000" 
+                        frameborder="0" width="600" height="400" allowfullscreen="true" 
+                        title="Accessibility project presentation slides">
+                </iframe>
+                <p>Slide deck from my presentation on web accessibility best practices, delivered at the Portland Web Development Meetup.</p>
+            </section>
+
+            <section>
+                <h2>Image Gallery</h2>
+                
+                <figure>
+                    <picture>
+                        <source media="(min-width: 800px)" srcset="assets/images/workspace-large.webp">
+                        <source media="(min-width: 400px)" srcset="assets/images/workspace-medium.webp">
+                        <img src="assets/images/workspace-small.jpg" alt="Sarah's home office setup with dual monitors, mechanical keyboard, and plants">
+                    </picture>
+                    <figcaption>My home office setup where I do most of my coding and content creation.</figcaption>
+                </figure>
+                
+                <figure>
+                    <picture>
+                        <source media="(min-width: 800px)" srcset="assets/images/conference-large.webp">
+                        <source media="(min-width: 400px)" srcset="assets/images/conference-medium.webp">
+                        <img src="assets/images/conference-small.jpg" alt="Sarah presenting at a tech conference with laptop and projection screen visible">
+                    </picture>
+                    <figcaption>Speaking at the Pacific Northwest Web Development Conference about accessibility in modern web applications.</figcaption>
+                </figure>
+                
+                <figure>
+                    <picture>
+                        <source media="(min-width: 800px)" srcset="assets/images/team-large.webp">
+                        <source media="(min-width: 400px)" srcset="assets/images/team-medium.webp">
+                        <img src="assets/images/team-small.jpg" alt="Group photo of Sarah with her hackathon team holding their first place trophy">
+                    </picture>
+                    <figcaption>Celebrating our hackathon victory with the amazing team that built VoiceNav.</figcaption>
+                </figure>
+                
+                <figure>
+                    <picture>
+                        <source media="(min-width: 800px)" srcset="assets/images/mentoring-large.webp">
+                        <source media="(min-width: 400px)" srcset="assets/images/mentoring-medium.webp">
+                        <img src="assets/images/mentoring-small.jpg" alt="Sarah working with students in computer lab during mentorship program session">
+                    </picture>
+                    <figcaption>Leading a mentorship session for new computer science students at Portland State University.</figcaption>
+                </figure>
+            </section>
+
+            <section>
+                <h2>Interactive Image Map</h2>
+                
+                <h3>My Development Workspace</h3>
+                <img src="assets/images/interactive-workspace.jpg" 
+                     alt="Detailed view of Sarah's development workspace with multiple areas highlighted for interaction"
+                     usemap="#workspace-map" width="800" height="600">
+                
+                <map name="workspace-map">
+                    <area shape="rect" coords="50,50,200,150" 
+                          href="https://code.visualstudio.com/" target="_blank" rel="noopener"
+                          alt="Visual Studio Code editor">
+                    <area shape="rect" coords="220,50,370,150" 
+                          href="https://www.figma.com/" target="_blank" rel="noopener"
+                          alt="Figma design tool">
+                    <area shape="rect" coords="400,200,550,300" 
+                          href="https://github.com/sarahjohnsondev" target="_blank" rel="noopener"
+                          alt="GitHub profile">
+                    <area shape="rect" coords="50,350,200,450" 
+                          href="https://developer.mozilla.org/" target="_blank" rel="noopener"
+                          alt="MDN Web Docs">
+                    <area shape="circle" coords="650,400,50" 
+                          href="https://codepen.io/sarahjohnsondev" target="_blank" rel="noopener"
+                          alt="CodePen experiments">
+                </map>
+                <p>Click on different areas of my workspace to explore the tools and resources I use daily. This interactive map demonstrates the use of HTML image maps with clickable regions.</p>
+            </section>
+
+            <section>
+                <h2>SVG Graphics</h2>
+                
+                <h3>Skills Progress Visualization</h3>
+                <svg width="400" height="300" xmlns="http://www.w3.org/2000/svg">
+                    <title>Sarah's Programming Skills Progress Chart</title>
+                    <desc>Bar chart showing proficiency levels in different programming languages and technologies</desc>
+                    
+                    <!-- Background -->
+                    <rect width="400" height="300" fill="#f8f9fa" stroke="#dee2e6" stroke-width="1"/>
+                    
+                    <!-- Title -->
+                    <text x="200" y="30" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="bold">
+                        Programming Skills Progress
+                    </text>
+                    
+                    <!-- HTML Bar -->
+                    <rect x="50" y="60" width="270" height="25" fill="#e74c3c"/>
+                    <text x="45" y="75" text-anchor="end" font-family="Arial, sans-serif" font-size="12">HTML</text>
+                    <text x="330" y="75" font-family="Arial, sans-serif" font-size="12">90%</text>
+                    
+                    <!-- CSS Bar -->
+                    <rect x="50" y="100" width="240" height="25" fill="#3498db"/>
+                    <text x="45" y="115" text-anchor="end" font-family="Arial, sans-serif" font-size="12">CSS</text>
+                    <text x="300" y="115" font-family="Arial, sans-serif" font-size="12">80%</text>
+                    
+                    <!-- JavaScript Bar -->
+                    <rect x="50" y="140" width="210" height="25" fill="#f1c40f"/>
+                    <text x="45" y="155" text-anchor="end" font-family="Arial, sans-serif" font-size="12">JavaScript</text>
+                    <text x="270" y="155" font-family="Arial, sans-serif" font-size="12">70%</text>
+                    
+                    <!-- Python Bar -->
+                    <rect x="50" y="180" width="180" height="25" fill="#2ecc71"/>
+                    <text x="45" y="195" text-anchor="end" font-family="Arial, sans-serif" font-size="12">Python</text>
+                    <text x="240" y="195" font-family="Arial, sans-serif" font-size="12">60%</text>
+                    
+                    <!-- React Bar -->
+                    <rect x="50" y="220" width="150" height="25" fill="#9b59b6"/>
+                    <text x="45" y="235" text-anchor="end" font-family="Arial, sans-serif" font-size="12">React</text>
+                    <text x="210" y="235" font-family="Arial, sans-serif" font-size="12">50%</text>
+                </svg>
+                <p>An SVG visualization showing my current proficiency levels in various programming languages and frameworks. Created using inline SVG to demonstrate scalable graphics integration.</p>
+            </section>
+
+            <section>
+                <h2>Document Embed</h2>
+                
+                <h3>Resume/CV</h3>
+                <object data="assets/documents/sarah-johnson-resume.pdf" type="application/pdf" width="100%" height="600">
+                    <p>Your browser doesn't support PDF viewing. You can <a href="assets/documents/sarah-johnson-resume.pdf">download my resume</a> instead.</p>
+                </object>
+                <p>My current resume highlighting my education, experience, and technical skills in web development and accessibility.</p>
+            </section>
+        </article>
+
+        <aside>
+            <h2>Media Credits</h2>
+            <dl>
+                <dt>Video Equipment</dt>
+                <dd>Canon EOS M50 Mark II, Blue Yeti Microphone, OBS Studio for recording</dd>
+                
+                <dt>Audio Production</dt>
+                <dd>Audacity for editing, Anchor.fm for podcast hosting and distribution</dd>
+                
+                <dt>Image Editing</dt>
+                <dd>Adobe Photoshop, GIMP, Squoosh.app for web optimization</dd>
+                
+                <dt>SVG Creation</dt>
+                <dd>Hand-coded SVG, Inkscape for complex graphics</dd>
+            </dl>
+            
+            <h2>File Formats Used</h2>
+            <ul>
+                <li><strong>Video:</strong> MP4 (H.264), WebM for broader compatibility</li>
+                <li><strong>Audio:</strong> MP3, OGG Vorbis for cross-browser support</li>
+                <li><strong>Images:</strong> WebP with JPEG fallbacks, SVG for scalable graphics</li>
+                <li><strong>Documents:</strong> PDF for universal accessibility</li>
+            </ul>
+        </aside>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Sarah Johnson. All rights reserved.</p>
+        <p>All media content created by Sarah Johnson unless otherwise noted.</p>
+        <p><a href="contact-form.html">Contact me</a> for licensing or collaboration inquiries.</p>
+    </footer>
+</body>
+</html>
